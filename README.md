@@ -44,14 +44,11 @@ sudo pacman -Syu linux-cachyos-surface-latest linux-cachyos-surface-latest-heade
 # or: sudo pacman -Syu linux-cachyos-surface linux-cachyos-surface-headers
 ```
 
-Each also comes as a **BORE** build, the Burst-Oriented Response Enhancer
-scheduler from CachyOS's `linux-cachyos-bore`, which favours interactive tasks
-when the CPU is busy. The packages above use EEVDF, CachyOS's default:
-
-```sh
-sudo pacman -Syu linux-cachyos-bore-surface-latest linux-cachyos-bore-surface-latest-headers
-# or: sudo pacman -Syu linux-cachyos-bore-surface linux-cachyos-bore-surface-headers
-```
+Both use EEVDF, CachyOS's default scheduler. The BORE builds
+(`linux-cachyos-bore-surface` and `linux-cachyos-bore-surface-latest`) ended on
+2026-12-25: their last versions can still be installed, but get no more updates.
+To move off one, install the package above that it matches, restart into it,
+and remove the BORE one.
 
 Updates then arrive through plain `pacman -Syu` like any other repo package.
 What changed in each version is on the releases page of the package's repo:
